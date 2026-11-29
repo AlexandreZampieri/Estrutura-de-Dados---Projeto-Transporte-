@@ -1,0 +1,14 @@
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\bin\Debug\net8.0\Projeto-transporte.exe
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\bin\Debug\net8.0\Projeto-transporte.deps.json
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\bin\Debug\net8.0\Projeto-transporte.runtimeconfig.json
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\bin\Debug\net8.0\Projeto-transporte.dll
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\bin\Debug\net8.0\Projeto-transporte.pdb
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\obj\Debug\net8.0\Projeto-transporte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\obj\Debug\net8.0\Projeto-transporte.AssemblyInfoInputs.cache
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\obj\Debug\net8.0\Projeto-transporte.AssemblyInfo.cs
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\obj\Debug\net8.0\Projeto-transporte.csproj.CoreCompileInputs.cache
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\obj\Debug\net8.0\Projeto-transporte.dll
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\obj\Debug\net8.0\refint\Projeto-transporte.dll
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\obj\Debug\net8.0\Projeto-transporte.pdb
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\obj\Debug\net8.0\Projeto-transporte.genruntimeconfig.cache
+C:\Users\cavia\OneDrive\Documentos\Estudos\C#\Projeto-transporte\Projeto-transporte\obj\Debug\net8.0\ref\Projeto-transporte.dll
